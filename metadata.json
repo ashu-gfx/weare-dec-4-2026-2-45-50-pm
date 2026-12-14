@@ -1,0 +1,6 @@
+{
+  "name": "WEARE®",
+  "description": "Simple & elegant wear for everyday — interactive editorial fashion studio and 3D garment showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
